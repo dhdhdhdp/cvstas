@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Портфолио</title>
+<style>
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+background: #f4f4f4;
+color: #333;
+line-height: 1.6;
+}
+header {
+background: #333;
+color: #fff;
+padding: 60px 20px;
+text-align: center;
+}
+header h1 {
+margin: 0;
+font-size: 2.5em;
+}
+header p {
+font-size: 1.2em;
+color: #ddd;
+}
+section {
+max-width: 900px;
+margin: auto;
+padding: 40px 20px;
+}
+h2 {
+color: #333;
+border-bottom: 2px solid #ddd;
+padding-bottom: 10px;
+margin-bottom: 20px;
+}
+.projects {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+gap: 20px;
+}
+.card {
+background: white;
+padding: 20px;
+border-radius: 8px;
+box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+transition: transform 0.2s;
+}
+.card:hover {
+transform: translateY(-5px);
+}
+footer {
+background: #333;
+color: #fff;
+text-align: center;
+padding: 20px;
+}
+a {
+color: #0077cc;
+text-decoration: none;
+}
+a:hover {
+text-decoration: underline;
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>Иван Иванов</h1>
+<p>Веб-разработчик • Дизайнер • Фрилансер</p>
+</header>
+
+<section>
+<h2>Обо мне</h2>
+<p>
+Привет! Я занимаюсь веб-разработкой и созданием современных сайтов.
+Люблю минимализм, чистый код и удобные интерфейсы.
+</p>
+</section>
+
+<section>
+<h2>Навыки</h2>
+<p>HTML • CSS • JavaScript • React • Node.js • Figma</p>
+</section>
+
+<section>
+<h2>Проекты</h2>
+<div class="projects">
+<div class="card">
+<h3>Проект 1</h3>
+<p>Описание проекта. <a href="#">Смотреть</a></p>
+</div>
+<div class="card">
+<h3>Проект 2</h3>
+<p>Описание проекта. <a href="#">Смотреть</a></p>
+</div>
+<div class="card">
+<h3>Проект 3</h3>
+<p>Описание проекта. <a href="#">Смотреть</a></p>
+</div>
+</div>
+</section>
+
+<section>
+<h2>Контакты</h2>
+<p>Email: <a href="mailto:example@mail.com">example@mail.com</a></p>
+<p>LinkedIn: <a href="#">linkedin.com/in/example</a></p>
+<p>GitHub: <a href="#">github.com/example</a></p>
+</section>
+
+<footer>
+<p>&copy; 2025 Иван Иванов</p>
+</footer>
+
+</body>
+</html>
